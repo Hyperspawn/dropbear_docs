@@ -1,3 +1,5 @@
+> **The part-by-part guide generated from the v2 CAD is [BUILD_GUIDE.md](../BUILD_GUIDE.md)**: every link of the robot, every part, with pictures. This page is an early outline and is being replaced by it.
+
 # Torso Build Guide
 
 This guide provides step-by-step instructions for assembling the Dropbear torso.
