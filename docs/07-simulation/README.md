@@ -2,7 +2,9 @@
 
 Virtual testing and development environment for the Dropbear humanoid robot.
 
-Main simulation repo: [dropbear-simulation](https://github.com/Hyperspawn/dropbear_sim)
+Main simulation repo: [dropbear_sim](https://github.com/Hyperspawn/dropbear_sim)
+
+Walking policies are trained in [dropbear-wbc](https://github.com/Hyperspawn/dropbear-wbc) (Isaac Lab, RSL-RL). That is the one training stack now. The models it uses come from [dropbear_mjcf](https://github.com/Hyperspawn/dropbear_mjcf) and [dropbear_urdf](https://github.com/Hyperspawn/dropbear_urdf). [dropbear-locomotion](https://github.com/Hyperspawn/dropbear-locomotion) was the first walker and is kept for reference.
 
 ## Simulation Platforms
 
