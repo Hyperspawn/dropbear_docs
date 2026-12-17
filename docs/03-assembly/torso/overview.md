@@ -31,6 +31,6 @@ Estimated assembly time: 4-6 hours
 ## Next Steps
 
 1. Review [parts list](parts.md)
-2. Understand [actuator systems](actuators.md)
+2. Understand [actuator systems](build-guide.md#step-5-install-actuators)
 3. Follow the [build guide](build-guide.md)
 4. Complete [quality assurance](qa-checklist.md)
