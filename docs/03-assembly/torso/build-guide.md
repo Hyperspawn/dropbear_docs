@@ -58,20 +58,12 @@ This guide provides step-by-step instructions for assembling the Dropbear torso.
 
 ### Step 5: Install Actuators
 
-1. **Waist Rotation Actuator**
-   - Mount to pelvis interface
-   - Apply thread locker to mounting bolts
-   - Torque to specification (see actuators.md)
+The final build has no waist joint. The torso frame is the root link and carries four motors (see Step 1 in [BUILD_GUIDE.md](../BUILD_GUIDE.md#torso)):
 
-2. **Waist Tilt Actuator**
-   - Install in gimbal mount
-   - Verify range of motion
-   - Connect control cables
+1. **Shoulder pitch, left and right**: X10-200, joints `LH_yaw` and `RH_yaw`
+2. **Hip roll, left and right**: X8-120, joints `PG_left_leg_pitch` and `PG_right_leg_pitch`
 
-3. **Waist Lean Actuator**
-   - Mount perpendicular to tilt actuator
-   - Test combined motion range
-   - Secure all wiring
+The joint names come from the CAD export and don't match the roles. Go by the role.
 
 ### Step 6: Cable Management
 
